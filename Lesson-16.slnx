@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/Car/" />
+  <Project Path="Domain/Domain.csproj" />
+  <Project Path="Infrastructure/Infrastructure.csproj" />
+  <Project Path="MainApp/MainApp.csproj" />
+</Solution>
